@@ -1,7 +1,7 @@
 import { useMemo } from 'react'
 import { FaCalendarAlt, FaStore, FaHospital, FaMosque } from 'react-icons/fa'
 import { motion } from 'framer-motion'
-
+import {ROUTES} from '../constants/routes.ts';
 import { Button } from '../components/ui/button'
 import { FeaturedEventsCarousel } from '../components/custom/FeaturedEventsCarousel'
 import { EventList } from '../components/custom/events/EventList'
@@ -280,7 +280,7 @@ export function HomePageContent() {
               size="sm"
               className="bg-gradient-to-r hover:from-primary/10 hover:to-primary/20"
             >
-              <Link to="/add-event" className="flex items-center">
+              <Link to={ROUTES.ADD_EVENT} target="_blank" className="flex items-center">
                 Want to add an event? Submit it here!
                 <CalendarPlus className="ml-1 h-4 w-4" />
               </Link>

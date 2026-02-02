@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { Moon, Sun, ExternalLink } from 'lucide-react'
 import { useThemeContext } from '../../theme/ThemeProvider'
 import { Switch } from '../../components/ui/switch'
+import {ROUTES} from '../../constants/routes.ts';
 
 export default function Footer() {
   const { isDarkMode, toggleDarkMode } = useThemeContext()
@@ -47,7 +48,8 @@ export default function Footer() {
                   </li>
                   <li>
                     <Link
-                      to="/add-event"
+                      to={ROUTES.ADD_EVENT}
+                      target="_blank"
                       className="block truncate text-muted-foreground transition-colors hover:text-foreground"
                     >
                       Add Event

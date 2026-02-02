@@ -40,7 +40,7 @@ function App() {
                 <Route path={ROUTES.HOME} element={<Layout />}>
                   <Route index element={<HomePage />} />
                   <Route path={ROUTES.EVENTS} element={<EventsPage />} />
-                  <Route path={ROUTES.ADD_EVENT} element={<AddEventPage />} />
+                  {/* <Route path={ROUTES.ADD_EVENT} element={<AddEventPage />} /> */}
                   <Route path={ROUTES.MASAAJID} element={<MasaajidPage />} />
                   <Route
                     path={ROUTES.HALAL_GROCERY}

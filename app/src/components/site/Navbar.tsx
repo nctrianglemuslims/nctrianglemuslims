@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu, ExternalLink, ChevronDown } from 'lucide-react'
 import { Button } from '../../components/ui/button'
+import {ROUTES} from '../../constants/routes.ts';
 import {
   Sheet,
   SheetContent,
@@ -123,10 +124,11 @@ export default function Navbar() {
                       <li>
                         <NavigationMenuLink asChild>
                           <Link
-                            to="/add-event"
+                            to={ROUTES.ADD_EVENT}
+                            target="_blank"
                             className={cn(
                               'block space-y-1 rounded-md p-3 leading-none no-underline transition-colors outline-none select-none hover:bg-accent hover:text-accent-foreground focus:bg-accent focus:text-accent-foreground',
-                              isActiveRoute('/add-event') &&
+                              isActiveRoute(ROUTES.ADD_EVENT) &&
                                 'bg-accent text-accent-foreground',
                             )}
                           >
@@ -336,11 +338,12 @@ export default function Navbar() {
                     </p>
                   </Link>
                   <Link
-                    to="/add-event"
+                    to={ROUTES.ADD_EVENT}
+                    target="_blank"
                     onClick={() => setIsOpen(false)}
                     className={cn(
                       'block rounded-md p-3 transition-colors',
-                      isActiveRoute('/add-event')
+                      isActiveRoute(ROUTES.ADD_EVENT)
                         ? 'bg-accent text-accent-foreground'
                         : 'hover:bg-accent hover:text-accent-foreground',
                     )}

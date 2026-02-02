@@ -11,6 +11,7 @@ import { EventDetailsView } from '../components/custom/EventDetails'
 import { EventCalendar } from '../components/custom/events/EventCalendar'
 import { EventList } from '../components/custom/events/EventList'
 import { useIsMobile } from '../hooks/use-mobile'
+import {ROUTES} from '../constants/routes.ts';
 
 export function EventsPage() {
   const [date, setDate] = useState<Date>(new Date())
@@ -109,7 +110,7 @@ export function EventsPage() {
           Browse upcoming events in the Triangle Muslim community
         </p>
         <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
-          <Link to="/add-event">
+          <Link to={ROUTES.ADD_EVENT} target="_blank">
             <Button className="inline-flex gap-2">
               <PlusCircle className="h-4 w-4" />
               Submit an Event
@@ -196,7 +197,7 @@ export function EventsPage() {
           <p className="mt-1 text-sm text-muted-foreground">
             There are no events scheduled at this time.
           </p>
-          <Link to="/add-event" className="mt-4">
+          <Link to={ROUTES.ADD_EVENT} target="_blank" className="mt-4">
             <Button size="sm">Submit an Event</Button>
           </Link>
         </div>

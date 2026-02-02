@@ -2,7 +2,7 @@
 export const ROUTES = {
   HOME: '/',
   EVENTS: '/events',
-  ADD_EVENT: '/add-event',
+  ADD_EVENT: "https://docs.google.com/forms/d/e/1FAIpQLScM3D9XP3WfXRSfSpBZBV-8m_xVNNCckIgqS24E96jfeqfp9A/viewform", // ADD_EVENT: '/add-event',
   MASAAJID: '/masaajid',
   HALAL_GROCERY: '/halal-grocery',
   HEALTHCARE_PROVIDERS: '/healthcare-providers',
